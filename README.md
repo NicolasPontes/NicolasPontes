@@ -1,6 +1,15 @@
 ### 👋 Olá! Eu sou o Nicolas Pontes
 
-**Analista de dados em formação**, atualmente finalizei meu contrato de aprendiz administrativo na Toyota. Trabalho com **Python (Pandas), SQL e Excel** para extrair, tratar e interpretar dados, com foco em transformar informação em decisão. Também tenho interesse em desenvolvimento backend e automações, usando PHP e C para construir as ferramentas por trás da análise.
+**Desenvolvedor Fullstack**, com foco em construir aplicações completas, do banco de dados à interface. Trabalho com **TypeScript, Node.js, React e PostgreSQL**, e trago na bagagem uma base sólida em **Python, SQL e PHP**, além de experiência com dados e rotinas administrativas na Toyota, o que me dá uma visão prática de como o software resolve problemas reais de negócio.
+
+---
+
+### 🚀 No que estou focado
+
+- 🧩 Desenvolvimento de APIs com **Node.js** e **TypeScript**
+- ⚛️ Interfaces modernas e componentizadas com **React**
+- 🗄️ Modelagem e consultas em **PostgreSQL**
+- 🔧 Automações e ferramentas backend com **PHP, Laravel e Python**
 
 ---
 
@@ -16,11 +25,12 @@
 ### 🛠️ Stack e ferramentas
 
 <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+  <img width="50" height="50" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+  <img width="50" height="50" alt="Node.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img width="50" height="50" alt="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img width="50" height="50" alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
   <img width="50" height="50" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
   <img width="50" height="50" alt="SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
   <img width="50" height="50" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img width="50" height="50" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-line-wordmark.svg" />
-  <img width="50" height="50" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-  <img width="50" height="50" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-  <img width="50" height="50" alt="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" />
-</div>
+  <img width="50" height="50" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
+</div>  
