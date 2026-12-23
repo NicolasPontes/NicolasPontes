@@ -8,7 +8,7 @@
 
 - 🧩 Desenvolvimento de APIs com **Node.js** e **TypeScript**
 - ⚛️ Interfaces modernas e componentizadas com **React**
-- 🗄️ Modelagem e consultas em **PostgreSQL**
+- 🗄️ Modelagem e consultas em **PostgreSQL, e MySQL**
 - 🔧 Automações e ferramentas backend com **PHP, Laravel e Python**
 
 ---
